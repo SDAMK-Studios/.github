@@ -10,13 +10,9 @@
   <i>IFCE Campus Maranguape</i>
 </p>
 
----
-
 ## 📌 Sobre a SDAMK Studios
 
 A **SDAMK Studios** é uma organização acadêmica idealizada e mantida por estudantes do **IFCE Campus Maranguape**. Nosso repositório `.github` centraliza a documentação institucional, padrões organizacionais e o acesso direto ao nosso ecossistema de projetos.
-
----
 
 ## 🚀 Nossos Projetos & Repositórios
 
@@ -26,12 +22,10 @@ Acesse diretamente os principais repositórios mantidos pela equipe:
 * 📇 **[AgendaContatos](https://github.com/SDAMK-Studios/AgendaContatos):** Módulo de gestão de contatos focado em operações CRUD, persistência offline em MySQL e tolerância a falhas.
 * 🔐 **[01-sistema-login](https://github.com/SDAMK-Studios/01-sistema-login):** Sistema de autenticação e controle de acessos da organização.
 
----
-
 ## 👥 Integrantes da Equipe & Divisão de Papéis
 
 <p align="center">
-  <sub><b>SDAMK Studios:</b> Saulo, Davi, Andresson, Matheus, Kalleo e Caio</sub>
+  <sub><b>SDAMK Studios Equipe:</b> Saulo, Davi, Andresson, Matheus, Kalleo e Caio</sub>
 </p>
 
 | Integrante | Papéis e Responsabilidades na Organização |
@@ -43,16 +37,15 @@ Acesse diretamente os principais repositórios mantidos pela equipe:
 | **Andresson** | UI, Testes |
 | **Caio** | UI |
 
----
-
 ## 📁 Estrutura do Diretório
 
 A organização deste repositório especial segue a estrutura padrão exigida pelo GitHub para exibição do perfil da organização:
 
 ```text
 .github/
-└── profile/                        # Pasta especial do perfil público da organização
-    ├── README.md                   # Cartão de visita e apresentação da SDAMK Studios
-    └── imagens/                    # Recursos gráficos da organização
-        ├── logo_SDAMK _STUDIOS.png # Logomarca oficial da SDAMK Studios
-        └── README.md               # Documentação interna do diretório de mídias
+├── profile/
+│   ├── imagens/
+│       ├── README.md
+│       └── logo_SDAMK_STUDIOS.png
+│   └── README.md
+└── README.md
