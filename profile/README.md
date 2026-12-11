@@ -35,7 +35,7 @@ Atualmente, estamos desenvolvendo um jogo de RPG em turnos em **Java**, inspirad
 | **Matheus** | GitHub · Relatório · UI                             |
 | **Gaspar**  | UI · Testes                                         |
 | **Saulo**   | Desenvolvimento Java · UI · UX                      |
-| **Caio**    | UI
+| **Caio**    | UI . Testes
 
 ## 🎯 Missão, Visão e Valores
 
